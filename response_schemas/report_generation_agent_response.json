@@ -1,0 +1,29 @@
+{
+  "agent_name": "Report Generation Agent",
+  "agent_id": "699f02354411dca7c441c31e",
+  "description": "Compiles all analysis outputs into a structured narrative report with key findings summary, data quality notes, anomaly highlights, forecast insights, and actionable recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  },
+  "response_schema": {
+    "report_title": "string",
+    "generated_date": "string",
+    "executive_summary": "string",
+    "data_quality_section": "string",
+    "anomaly_analysis_section": "string",
+    "forecast_insights_section": "string",
+    "key_findings": ["string"],
+    "recommendations": ["string"],
+    "conclusion": "string",
+    "overall_risk_level": "string",
+    "analysis_confidence": "string"
+  }
+}

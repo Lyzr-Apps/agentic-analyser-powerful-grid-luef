@@ -1,0 +1,49 @@
+{
+  "app_name": "FinSight Financial Data Analyzer",
+  "created_at": "2026-02-25",
+  "agents": {
+    "Analysis Coordinator": {
+      "agent_id": "699f025926e7995ef053938c",
+      "is_manager": true,
+      "managed_agents": [
+        "699f02344411dca7c441c31c",
+        "699f0235aa1e0d47921de85d",
+        "699f023526e7995ef0539370",
+        "699f02354411dca7c441c31e"
+      ],
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": false
+    },
+    "Data Cleaning Agent": {
+      "agent_id": "699f02344411dca7c441c31c",
+      "is_manager": false,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": false
+    },
+    "Anomaly Detection Agent": {
+      "agent_id": "699f0235aa1e0d47921de85d",
+      "is_manager": false,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": false
+    },
+    "Forecasting Agent": {
+      "agent_id": "699f023526e7995ef0539370",
+      "is_manager": false,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": false
+    },
+    "Report Generation Agent": {
+      "agent_id": "699f02354411dca7c441c31e",
+      "is_manager": false,
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": true
+    }
+  },
+  "primary_agent_id": "699f025926e7995ef053938c",
+  "primary_agent_name": "Analysis Coordinator"
+}

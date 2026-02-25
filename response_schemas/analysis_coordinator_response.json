@@ -1,0 +1,200 @@
+{
+  "agent_name": "Analysis Coordinator",
+  "agent_id": "699f025926e7995ef053938c",
+  "description": "Coordinates all sub-agents, routes uploaded financial data to each specialist, aggregates cleaned data, anomalies, forecasts, and report into a single comprehensive analysis output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_id": "string",
+    "analysis_date": "string",
+    "file_name": "string",
+    "data_cleaning": {
+      "total_records_raw": "number",
+      "total_records_clean": "number",
+      "duplicates_removed": "number",
+      "missing_values_handled": "number",
+      "data_quality_score": "number",
+      "cleaning_log": [
+        {
+          "field": "string",
+          "issue": "string",
+          "action": "string",
+          "count": "number"
+        }
+      ],
+      "clean_data_summary": "string"
+    },
+    "anomaly_detection": {
+      "total_transactions_analyzed": "number",
+      "total_anomalies_found": "number",
+      "critical_count": "number",
+      "warning_count": "number",
+      "info_count": "number",
+      "anomalies": [
+        {
+          "id": "string",
+          "transaction_date": "string",
+          "description": "string",
+          "amount": "number",
+          "category": "string",
+          "anomaly_type": "string",
+          "severity": "string",
+          "severity_score": "number",
+          "explanation": "string",
+          "recommendation": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "forecasting": {
+      "forecast_period": "string",
+      "overall_trend": "string",
+      "trend_direction": "string",
+      "growth_rate_percentage": "number",
+      "forecast_confidence": "string",
+      "revenue_forecasts": [
+        {
+          "period": "string",
+          "projected_value": "number",
+          "change_percentage": "number",
+          "confidence": "string"
+        }
+      ],
+      "spending_projections": [
+        {
+          "category": "string",
+          "current_average": "number",
+          "projected_average": "number",
+          "change_percentage": "number",
+          "trend": "string"
+        }
+      ],
+      "seasonal_patterns": [
+        {
+          "pattern_name": "string",
+          "description": "string",
+          "period": "string",
+          "impact": "string"
+        }
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "report": {
+      "report_title": "string",
+      "generated_date": "string",
+      "executive_summary": "string",
+      "data_quality_section": "string",
+      "anomaly_analysis_section": "string",
+      "forecast_insights_section": "string",
+      "key_findings": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "conclusion": "string",
+      "overall_risk_level": "string",
+      "analysis_confidence": "string"
+    }
+  },
+  "example_response": {
+    "analysis_id": "sample string",
+    "analysis_date": "sample string",
+    "file_name": "sample string",
+    "data_cleaning": {
+      "total_records_raw": 0,
+      "total_records_clean": 0,
+      "duplicates_removed": 0,
+      "missing_values_handled": 0,
+      "data_quality_score": 0,
+      "cleaning_log": [
+        {
+          "field": "sample string",
+          "issue": "sample string",
+          "action": "sample string",
+          "count": 0
+        }
+      ],
+      "clean_data_summary": "sample string"
+    },
+    "anomaly_detection": {
+      "total_transactions_analyzed": 0,
+      "total_anomalies_found": 0,
+      "critical_count": 0,
+      "warning_count": 0,
+      "info_count": 0,
+      "anomalies": [
+        {
+          "id": "sample string",
+          "transaction_date": "sample string",
+          "description": "sample string",
+          "amount": 0,
+          "category": "sample string",
+          "anomaly_type": "sample string",
+          "severity": "sample string",
+          "severity_score": 0,
+          "explanation": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    },
+    "forecasting": {
+      "forecast_period": "sample string",
+      "overall_trend": "sample string",
+      "trend_direction": "sample string",
+      "growth_rate_percentage": 0,
+      "forecast_confidence": "sample string",
+      "revenue_forecasts": [
+        {
+          "period": "sample string",
+          "projected_value": 0,
+          "change_percentage": 0,
+          "confidence": "sample string"
+        }
+      ],
+      "spending_projections": [
+        {
+          "category": "sample string",
+          "current_average": 0,
+          "projected_average": 0,
+          "change_percentage": 0,
+          "trend": "sample string"
+        }
+      ],
+      "seasonal_patterns": [
+        {
+          "pattern_name": "sample string",
+          "description": "sample string",
+          "period": "sample string",
+          "impact": "sample string"
+        }
+      ],
+      "recommendations": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    },
+    "report": {
+      "report_title": "sample string",
+      "generated_date": "sample string",
+      "executive_summary": "sample string",
+      "data_quality_section": "sample string",
+      "anomaly_analysis_section": "sample string",
+      "forecast_insights_section": "sample string",
+      "key_findings": [
+        "sample string"
+      ],
+      "recommendations": [
+        "sample string"
+      ],
+      "conclusion": "sample string",
+      "overall_risk_level": "sample string",
+      "analysis_confidence": "sample string"
+    }
+  }
+}

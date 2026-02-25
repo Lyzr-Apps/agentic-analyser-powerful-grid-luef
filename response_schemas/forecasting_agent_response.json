@@ -1,0 +1,42 @@
+{
+  "agent_name": "Forecasting Agent",
+  "agent_id": "699f023526e7995ef0539370",
+  "description": "Identifies financial trends and generates predictions - revenue forecasting, spending pattern projections, seasonal trend analysis, and growth rate estimations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "forecast_period": "string",
+    "overall_trend": "string",
+    "trend_direction": "string",
+    "growth_rate_percentage": "number",
+    "forecast_confidence": "string",
+    "revenue_forecasts": [
+      {
+        "period": "string",
+        "projected_value": "number",
+        "change_percentage": "number",
+        "confidence": "string"
+      }
+    ],
+    "spending_projections": [
+      {
+        "category": "string",
+        "current_average": "number",
+        "projected_average": "number",
+        "change_percentage": "number",
+        "trend": "string"
+      }
+    ],
+    "seasonal_patterns": [
+      {
+        "pattern_name": "string",
+        "description": "string",
+        "period": "string",
+        "impact": "string"
+      }
+    ],
+    "recommendations": ["string"],
+    "summary": "string"
+  }
+}

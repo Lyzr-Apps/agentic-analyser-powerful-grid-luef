@@ -1,0 +1,30 @@
+{
+  "agent_name": "Anomaly Detection Agent",
+  "agent_id": "699f0235aa1e0d47921de85d",
+  "description": "Analyzes transaction data to identify statistical outliers, suspicious patterns, duplicate transactions, and unusual spending spikes, providing flagged items with severity scores",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_transactions_analyzed": "number",
+    "total_anomalies_found": "number",
+    "critical_count": "number",
+    "warning_count": "number",
+    "info_count": "number",
+    "anomalies": [
+      {
+        "id": "string",
+        "transaction_date": "string",
+        "description": "string",
+        "amount": "number",
+        "category": "string",
+        "anomaly_type": "string",
+        "severity": "string",
+        "severity_score": "number",
+        "explanation": "string",
+        "recommendation": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

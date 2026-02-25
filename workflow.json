@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Financial Data Upload", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Analysis Coordinator", "nodeCategory": "agent"},
+    {"id": "data_cleaning_agent", "type": "Agent", "label": "Data Cleaning Agent", "nodeCategory": "agent"},
+    {"id": "anomaly_detection_agent", "type": "Agent", "label": "Anomaly Detection Agent", "nodeCategory": "agent"},
+    {"id": "forecasting_agent", "type": "Agent", "label": "Forecasting Agent", "nodeCategory": "agent"},
+    {"id": "report_generation_agent", "type": "Agent", "label": "Report Generation Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Analysis Report", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "data_cleaning_agent"},
+    {"source": "manager_agent", "target": "anomaly_detection_agent"},
+    {"source": "manager_agent", "target": "forecasting_agent"},
+    {"source": "manager_agent", "target": "report_generation_agent"},
+    {"source": "data_cleaning_agent", "target": "output_node"},
+    {"source": "anomaly_detection_agent", "target": "output_node"},
+    {"source": "forecasting_agent", "target": "output_node"},
+    {"source": "report_generation_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "analysis_coordinator": {
+      "agent_id": "699f025926e7995ef053938c",
+      "name": "Analysis Coordinator",
+      "role": "Financial Analysis Coordination Manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": [
+        "699f02344411dca7c441c31c",
+        "699f0235aa1e0d47921de85d",
+        "699f023526e7995ef0539370",
+        "699f02354411dca7c441c31e"
+      ]
+    },
+    "data_cleaning_agent": {
+      "agent_id": "699f02344411dca7c441c31c",
+      "name": "Data Cleaning Agent",
+      "role": "Financial Data Preprocessing Specialist",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false
+    },
+    "anomaly_detection_agent": {
+      "agent_id": "699f0235aa1e0d47921de85d",
+      "name": "Anomaly Detection Agent",
+      "role": "Financial Anomaly Detection Specialist",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false
+    },
+    "forecasting_agent": {
+      "agent_id": "699f023526e7995ef0539370",
+      "name": "Forecasting Agent",
+      "role": "Financial Forecasting and Trend Analysis Specialist",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": false
+    },
+    "report_generation_agent": {
+      "agent_id": "699f02354411dca7c441c31e",
+      "name": "Report Generation Agent",
+      "role": "Financial Report Generation Specialist",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "is_manager": false,
+      "file_output": true
+    }
+  }
+}

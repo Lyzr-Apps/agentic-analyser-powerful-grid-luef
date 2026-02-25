@@ -1,0 +1,27 @@
+{
+  "agent_name": "Data Cleaning Agent",
+  "agent_id": "699f02344411dca7c441c31c",
+  "description": "Cleans and transforms raw financial data - handles missing values, normalizes formats, removes duplicates, standardizes currency and date fields, and outputs a clean dataset summary",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "total_records_raw": "number",
+    "total_records_clean": "number",
+    "duplicates_removed": "number",
+    "missing_values_handled": "number",
+    "date_formats_normalized": "number",
+    "currency_standardized": "number",
+    "invalid_records_flagged": "number",
+    "data_quality_score": "number",
+    "cleaning_log": [
+      {
+        "field": "string",
+        "issue": "string",
+        "action": "string",
+        "count": "number"
+      }
+    ],
+    "clean_data_summary": "string"
+  }
+}
